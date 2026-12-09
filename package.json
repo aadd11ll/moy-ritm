@@ -1,0 +1,12 @@
+{
+  "name": "moy-ritm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Личный трекер привычек и целей с аятом и хадисом дня",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/model.test.mjs",
+    "check": "node --check dist/app.js && node --check dist/model.js && node --check dist/storage.js && node --check dist/content.js"
+  }
+}
